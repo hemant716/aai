@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fake News Detector</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <header class="container">
+    <h1>📰 Fake News Detector</h1>
+    <p class="sub">Paste a headline or paragraph and get an instant prediction.</p>
+  </header>
+
+  <main class="container card">
+    <label for="newsText" class="label">Your text</label>
+    <textarea id="newsText" class="input" rows="8" placeholder="Type or paste news text here..."></textarea>
+
+    <div class="row">
+      <button id="analyzeBtn" class="btn">Analyze</button>
+      <button id="clearBtn" class="btn btn--ghost">Clear</button>
+    </div>
+
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <section id="resultBox" class="result hidden" role="region" aria-label="Prediction result">
+      <div class="result__badge" id="resultLabel">—</div>
+      <div class="result__meta">
+        <span id="probText">Probability: —</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container foot">
+    <small>Built with Flask + Vanilla JS</small>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
