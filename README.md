@@ -52,7 +52,9 @@ The backend will run at http://127.0.0.1:5000/
 ### 5️⃣ Open the frontend
 
 1.Open index.html in your browser.
+
 2.Type/paste news text and click Analyze.
+
 3.The frontend will call the /predict API and display results.
 
 ### 📡 API Endpoint
@@ -76,3 +78,39 @@ Response (JSON):
 
 ![Home Page](screenshots/home.png)
 
+### 📁 Project Structure
+```bash
+fake-news-detection/
+│
+├── app.py                     # Flask main app file
+├── model.pkl                  # Trained ML model (Naive Bayes)
+├── tfidf_vectorizer.pkl       # Pickled TF-IDF vectorizer
+├── dataPreProcessing.py       # Script for cleaning and preprocessing dataset
+├── test.py                    # Test file to check predictions
+├── static/                    # CSS / JS files
+├── templates/                 # HTML frontend (index.html, results.html)
+├── screenshots/               # (Optional) App screenshots
+├── requirements.txt           # Python dependencies
+└── README.md                  # This file
+```
+
+### 🧠 How It Works
+
+1.Data Preprocessing – News text is cleaned (lowercasing, removing special characters).
+
+2.Vectorization – Text is converted into numerical features using TF-IDF.
+
+3.Model Training – A Multinomial Naive Bayes classifier is trained on Fake vs Real news dataset.
+
+4.Prediction – User inputs text, the model predicts whether it’s FAKE or REAL, along with probability.
+
+5.Flask Frontend – A simple UI built with HTML, CSS, JS sends text to Flask API (/predict) and displays results.
+
+### 📜 License
+
+This project is licensed under the MIT License.
+Feel free to use, modify, and distribute it.
+
+###🙋‍♂️ Author
+
+Made with 💙 by Divyanshu Giri
