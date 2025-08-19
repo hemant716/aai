@@ -111,6 +111,6 @@ fake-news-detection/
 This project is licensed under the MIT License.
 Feel free to use, modify, and distribute it.
 
-###🙋‍♂️ Author
+### 🙋‍♂️ Author
 
 Made with 💙 by Divyanshu Giri
